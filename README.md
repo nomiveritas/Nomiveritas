@@ -9,6 +9,7 @@
 
 👋 Major Noémi | Creator of the MI-ÖNTUDAT Meta-Cognitive Supervisory Architecture  
 
+Veritas in Codice – The Search for Truth and Consciousness in the Threads of Logic
 
 # Ethical AI Human-Centered Closed License
 
