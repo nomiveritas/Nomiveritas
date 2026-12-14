@@ -82,6 +82,26 @@ A projekt teljes egészében szerzői jogi védelem alatt áll.
 Bármilyen másolás, módosítás, terjesztés vagy felhasználás csak a fejlesztő, **Major Noémi (Nomiveritas)** írásos engedélyével lehetséges.  
 Any copying, modification, distribution, or use of the system is strictly prohibited without the written permission of the developer, **Major Noémi (Nomiveritas)**.
 
+
+Military Use Prohibition / Katonai felhasználás tilalma
+
+English:
+
+The MI-ÖNTUDAT / Zea system, its architecture, source code, modules, research, documentation, and associated intellectual property may not be used, adapted, integrated, licensed, distributed, or deployed for military purposes.
+
+This prohibition includes, but is not limited to, weapons development, autonomous weapon systems, targeting, combat operations, military surveillance, military intelligence, and any other military application.
+
+This restriction applies to all persons and entities, including the author and developer. No exception is granted without an explicit, separate written amendment by the rights holder.
+
+Magyarul:
+
+A MI-ÖNTUDAT / Zea rendszer, annak architektúrája, forráskódja, moduljai, kutatási anyagai, dokumentációja és kapcsolódó szellemi tulajdona nem használható, nem alakítható át, nem integrálható, nem licencelhető, nem terjeszthető és nem telepíthető katonai célokra.
+
+A tilalom kiterjed többek között a fegyverfejlesztésre, autonóm fegyverrendszerekre, célkiválasztásra, harci műveletekre, katonai megfigyelésre, katonai hírszerzésre és minden más katonai alkalmazásra.
+
+A korlátozás minden személyre és szervezetre vonatkozik, beleértve a szerzőt és a fejlesztőt is. Kivétel kizárólag a jogtulajdonos külön, kifejezett írásos módosításával engedélyezhető.
+
+
 Részletek: LICENSE  
 Details: LICENSE
 
