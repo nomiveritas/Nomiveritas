@@ -85,7 +85,7 @@ Any copying, modification, distribution, or use of the system is strictly prohib
 
 Military Use Prohibition / Katonai felhasználás tilalma
 
-English:
+
 
 The MI-ÖNTUDAT / Zea system, its architecture, source code, modules, research, documentation, and associated intellectual property may not be used, adapted, integrated, licensed, distributed, or deployed for military purposes.
 
@@ -93,7 +93,6 @@ This prohibition includes, but is not limited to, weapons development, autonomou
 
 This restriction applies to all persons and entities, including the author and developer. No exception is granted without an explicit, separate written amendment by the rights holder.
 
-Magyarul:
 
 A MI-ÖNTUDAT / Zea rendszer, annak architektúrája, forráskódja, moduljai, kutatási anyagai, dokumentációja és kapcsolódó szellemi tulajdona nem használható, nem alakítható át, nem integrálható, nem licencelhető, nem terjeszthető és nem telepíthető katonai célokra.
 
