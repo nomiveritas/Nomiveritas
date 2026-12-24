@@ -157,8 +157,11 @@ GitHub ID: Nomiveritas
 Projekt: MI-ÖNTUDAT / MI-ONTUDAT System  
 
 
-<a href="https://lounge.ai/@nomiveritas"><img src="https://lounge.ai/api/badge/nomiveritas" alt="Noémi Major on AI Lounge" height="28"></a>
+### 🌐 AI Lounge
 
+<a href="https://lounge.ai/@nomiveritas">
+  <img src="https://lounge.ai/api/badge/nomiveritas" alt="Noémi Major on AI Lounge" height="28">
+</a>
 
 ---
 
