@@ -11,6 +11,28 @@
   <em>“AI should not be a tool, but a companion.”</em>
 </p>
 
+## ✨ Projektáttekintő / Project at a Glance
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ARCHITECTURE-37%20MODULES-c9a45c?style=for-the-badge&labelColor=14213d" alt="37 modules">
+  <img src="https://img.shields.io/badge/STATUS-WORKING%20PROTOTYPE-247a68?style=for-the-badge&labelColor=14213d" alt="Working prototype">
+  <img src="https://img.shields.io/badge/FOCUS-AGI--ORIENTED-7556a8?style=for-the-badge&labelColor=14213d" alt="AGI-oriented research">
+  <img src="https://img.shields.io/badge/RESEARCH-DOCUMENTED%20TESTING-286a9b?style=for-the-badge&labelColor=14213d" alt="Documented testing">
+</p>
+
+| Mérföldkő / Milestone | Állapot / Focus |
+|---|---|
+| **Koncepció és kutatási irány / Concept and research direction** | A Zea önálló koncepciójának és célkitűzéseinek kialakítása. |
+| **Architektúra-fejlesztés / Architecture development** | A 37 modulból álló metakognitív architektúra kialakítása. |
+| **Prototípus és tesztelés / Prototype and testing** | **Működő prototípus, dokumentált tesztelési munka.** |
+| **Publikáció és dokumentáció / Publications and documentation** | Kutatási anyagok és szakmai publikációk nyilvános dokumentálása. |
+
+<p align="center">
+  <strong>MAJOR NOÉMI NOMIVERITAS</strong><br>
+  <em>Independent AI Researcher · AI Architect · Creator and Developer of Zea</em>
+</p>
+
+
 ---
 
 # 🇭🇺 Magyar
