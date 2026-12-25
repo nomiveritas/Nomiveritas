@@ -20,7 +20,7 @@
 **Zea – 37 modulból álló, AGI-orientált metakognitív mesterségesintelligencia-architektúra.**
 
 **Alkotó és fejlesztő:** Major Noémi Nomiveritas  
-**Szakmai megnevezés:** Független MI-kutató és MI-architekt  
+**Szakmai megnevezés:** Független MI-kutató | MI-architekt | MI-fejlesztő | Rendszertervező | Kiberbiztonsági kutató | Kiberbiztonsági mérnök / Etikus hacker  
 **Ország:** Magyarország
 
 A **MI-ÖNTUDAT – Zea** egy működő prototípus, amely az etikus, emberközpontú és metakognitív mesterséges intelligencia fejlesztésének önálló megközelítését képviseli.
@@ -77,7 +77,7 @@ A mesterséges intelligencia célja az emberi képességek kiegészítése, nem 
 **Zea – A 37-Module AGI-Oriented Meta-Cognitive Artificial Intelligence Architecture.**
 
 **Creator and Developer:** Major Noémi Nomiveritas  
-**Professional designation:** Independent AI Researcher and AI Architect  
+**Professional designation:** Independent Researcher | AI Researcher | AI Developer | AI Architect | Systems Designer | Cybersecurity Researcher | Cybersecurity Engineer / Ethical Hacker  
 **Country:** Hungary
 
 **MI-ÖNTUDAT – Zea** is a working prototype representing an independent approach to ethical, human-centered, and meta-cognitive artificial intelligence.
@@ -190,7 +190,9 @@ A részletes licencfeltételek: [LICENSE](./LICENSE)
 # 👩‍💻 Alkotó és fejlesztő / Creator and Developer
 
 **Major Noémi Nomiveritas**  
-Independent AI Researcher | AI Architect  
+Independent Researcher | AI Researcher | AI Developer | AI Architect | Systems Designer | Cybersecurity Researcher  
+Creator and Developer of the Zea Meta-Cognitive AI Architecture  
+Cybersecurity Engineer / Ethical Hacker  
 Hungary
 
 - GitHub: [nomiveritas](https://github.com/nomiveritas)
