@@ -1,53 +1,57 @@
-Non-AI License for MI-ÖNTUDAT
-
+Non-AI License for MI-ÖNTUDAT / Zea
 Copyright © 2025 Major Noémi (Nomiveritas)
-Email: noncsinoemi25@gmail.com
-
-License Summary
-
 All rights reserved.
 
-This software (the "Software") may not be used in any artificial intelligence (AI) system or application, including, but not limited to:
+SCOPE AND DEFINITIONS
 
-- AI model training,
-- AI model integration,
-- automated AI reasoning,
-- machine learning,
-- generative AI systems, or
-- any other AI-related purpose.
+This License applies to the MI-ÖNTUDAT / Zea materials made available by the rights holder, including the software, source code, architecture, modules, research materials, documentation, and associated intellectual property (collectively, the "Protected Materials").
 
-Any use, copying, modification, distribution, publication, sublicensing, or other exploitation of the Software requires the author's prior written permission. No free, implied, or automatic license is granted.
+"Rights Holder" means Major Noémi (Nomiveritas).
+"Third Party" means any person or organization other than the Rights Holder.
 
-The Software is provided "AS IS", without warranty of any kind, express or implied, including, but not limited to, the warranties of merchantability, fitness for a particular purpose, and non-infringement.
+RIGHTS HOLDER'S OWN OPERATION OF ZEA
 
-In no event shall the author be liable for any claim, damages, or other liability, whether in an action of contract, tort, or otherwise, arising from, out of, or in connection with the Software or the use of the Software.
+Nothing in this License prohibits or restricts the Rights Holder from creating, developing, operating, running, testing, maintaining, repairing, improving, or otherwise using MI-ÖNTUDAT / Zea as an artificial intelligence system.
 
-Special Non-AI Clause
+For clarity, the Rights Holder's own operation of Zea, including Zea's AI functions and internal AI-related processes, is expressly permitted and is not a breach of this License. The AI-use restrictions below apply to Third Parties' use of the Protected Materials, not to Zea's own operation by the Rights Holder.
 
-AI Use Prohibited
+THIRD-PARTY AI USE RESTRICTION
 
-Any use of the Software in connection with artificial intelligence, machine learning, neural networks, large language models (LLMs), automated decision-making systems, or similar technologies constitutes a direct violation of this License.
+Unless the Rights Holder has given prior, express written permission, no Third Party may use, copy, reproduce, adapt, modify, integrate, incorporate, train, fine-tune, distill, benchmark, deploy, operate, distribute, sublicense, publish, commercialize, or otherwise exploit any Protected Materials in, as part of, or in connection with any artificial intelligence or machine-learning system or application.
 
-Military Use Strictly Prohibited
+This restriction includes, without limitation:
+- AI model training or fine-tuning;
+- integration into, or use as a component of, another AI system;
+- use with machine learning, neural networks, or large language models (LLMs);
+- automated AI reasoning or decision-making;
+- generative AI systems; and
+- creation of copies, derivatives, or competing implementations based on the Protected Materials.
+
+This is a restriction on Third-Party use of the Protected Materials. It does not prohibit the Rights Holder's own development or operation of MI-ÖNTUDAT / Zea as described above.
+
+PERMISSION REQUIRED
+
+Any Third-Party use, copying, reproduction, modification, adaptation, distribution, publication, sublicensing, or commercialization of the Protected Materials requires the Rights Holder's prior express written permission. No free, implied, or automatic license is granted.
+
+MILITARY USE STRICTLY PROHIBITED
 
 The MI-ÖNTUDAT / Zea system, its architecture, source code, modules, research, documentation, and associated intellectual property may not be used, adapted, integrated, licensed, distributed, or deployed for military purposes.
 
 This prohibition includes, but is not limited to:
-
 - Weapons development;
 - Autonomous weapon systems;
 - Target identification and targeting;
 - Combat operations and military decision-making;
 - Military surveillance and intelligence;
-- Cyber warfare;
+- Cyber warfare; and
 - Any other military or warfare-related application.
 
-This prohibition applies to all individuals and organizations, without exception, including the author and creator, Major Noémi (Nomiveritas).
+This prohibition applies to all individuals and organizations, without exception, including the Rights Holder. The Rights Holder expressly declares that no military use of the MI-ÖNTUDAT / Zea system is authorized, including use by the Rights Holder herself.
 
-The author expressly declares that no military use of the MI-ÖNTUDAT / Zea system is authorized, including use by the author herself.
+DISCLAIMER
 
-Written Permission Required
+The Protected Materials are provided "AS IS", without warranty of any kind, express or implied, including, but not limited to, warranties of merchantability, fitness for a particular purpose, and non-infringement. To the maximum extent permitted by applicable law, the Rights Holder shall not be liable for any claim, damages, or other liability arising from the Protected Materials or their use.
 
-Any use, reproduction, modification, distribution, publication, or commercialization of the Software is permitted only with the prior written consent of Major Noémi.
+UNAUTHORIZED USE
 
-Unauthorized use automatically terminates any rights that may otherwise have been granted under this License.
+Any rights granted to a Third Party under a written permission are limited to the scope and duration stated in that permission. Unauthorized use is not permitted and may result in legal action under applicable law.
