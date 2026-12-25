@@ -70,47 +70,8 @@ A felsorolás a Zea architektúrához kapcsolódó kutatási és technológiai t
 
 Az ábra a Zea főbb funkcionális területeit és azok magas szintű kapcsolódását szemlélteti. Nem a teljes rendszerarchitektúra.
 
-```mermaid
-flowchart TB
-    A(["👤 FELHASZNÁLÓI BEMENET<br/>Feladat / kérdés"])
-    B["🛡️ TÖBBRÉTEGŰ ETIKAI ÉS BIZTONSÁGI SZŰRŐRÉTEG<br/>Integritás-ellenőrzés · manipuláció-védelem"]
-    C["🧠 METAKOGNITÍV VEZÉRLŐMAG<br/>A 37 modul dinamikus összehangolása · önellenőrzés"]
+![Zea – Funkcionális architekturális áttekintés](./assets/zea-functional-overview.svg)
 
-    A --> B --> C
-
-    subgraph L["FŐBB FUNKCIONÁLIS TERÜLETEK"]
-      direction LR
-      D["⚙️ KOGNITÍV TERÜLET<br/>Következtetés<br/>Tudástranszfer"]
-      E["💠 ADAPTÍV MEMÓRIA<br/>Tapasztalati tanulás"]
-      F["🤝 BELSŐ TANÁCS<br/>Elemző · empatikus<br/>alkotó nézőpontok"]
-    end
-
-    C --> D
-    C --> E
-    C --> F
-
-    D --> G["📊 AUDIT ÉS BENCHMARK<br/>Önmérés · naplózás"]
-    E --> G
-    F --> G
-
-    G --> H(["✨ VÉGSŐ, VALIDÁLT VÁLASZ"])
-
-    classDef input fill:#102A43,stroke:#55C2FF,color:#FFFFFF,stroke-width:2px
-    classDef guard fill:#34245C,stroke:#B69CFF,color:#FFFFFF,stroke-width:2px
-    classDef core fill:#173B63,stroke:#65D6CE,color:#FFFFFF,stroke-width:3px
-    classDef capability fill:#183A46,stroke:#5ED6C1,color:#FFFFFF,stroke-width:2px
-    classDef audit fill:#493719,stroke:#F5C45E,color:#FFFFFF,stroke-width:2px
-    classDef output fill:#174A39,stroke:#7CE0A3,color:#FFFFFF,stroke-width:3px
-
-    class A input
-    class B guard
-    class C core
-    class D,E,F capability
-    class G audit
-    class H output
-
-    style L fill:#101D2B,stroke:#6386A8,color:#EAF4FF,stroke-width:1px
-```
 
 ## Filozófia és jövőkép
 
@@ -174,47 +135,8 @@ This list presents the research and technological areas associated with the Zea 
 
 The diagram illustrates Zea's main functional areas and their high-level relationships. It is not the complete system architecture.
 
-```mermaid
-flowchart TB
-    A(["👤 USER INPUT<br/>Task / question"])
-    B["🛡️ MULTI-LAYER ETHICAL AND SECURITY FILTER<br/>Integrity checks · manipulation protection"]
-    C["🧠 META-COGNITIVE CONTROL CORE<br/>Dynamic coordination of 37 modules · self-monitoring"]
+![Zea – Functional Architectural Overview](./assets/zea-functional-overview.svg)
 
-    A --> B --> C
-
-    subgraph L["MAIN FUNCTIONAL AREAS"]
-      direction LR
-      D["⚙️ COGNITIVE AREA<br/>Reasoning<br/>Knowledge transfer"]
-      E["💠 ADAPTIVE MEMORY<br/>Experiential learning"]
-      F["🤝 INTERNAL COUNCIL<br/>Analytical · empathetic<br/>creative perspectives"]
-    end
-
-    C --> D
-    C --> E
-    C --> F
-
-    D --> G["📊 AUDIT AND BENCHMARK<br/>Self-measurement · logging"]
-    E --> G
-    F --> G
-
-    G --> H(["✨ FINAL VALIDATED RESPONSE"])
-
-    classDef input fill:#102A43,stroke:#55C2FF,color:#FFFFFF,stroke-width:2px
-    classDef guard fill:#34245C,stroke:#B69CFF,color:#FFFFFF,stroke-width:2px
-    classDef core fill:#173B63,stroke:#65D6CE,color:#FFFFFF,stroke-width:3px
-    classDef capability fill:#183A46,stroke:#5ED6C1,color:#FFFFFF,stroke-width:2px
-    classDef audit fill:#493719,stroke:#F5C45E,color:#FFFFFF,stroke-width:2px
-    classDef output fill:#174A39,stroke:#7CE0A3,color:#FFFFFF,stroke-width:3px
-
-    class A input
-    class B guard
-    class C core
-    class D,E,F capability
-    class G audit
-    class H output
-
-    style L fill:#101D2B,stroke:#6386A8,color:#EAF4FF,stroke-width:1px
-```
 
 ## Philosophy and Vision
 
