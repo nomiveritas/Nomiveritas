@@ -63,7 +63,7 @@ A belső architektúra, a forráskód, a saját fejlesztési módszerek, a konfi
 - Fejlett ember–MI együttműködés.
 - AGI-orientált architektúrakutatás.
 
-A felsorolás a projekt kutatási területeit mutatja be, nem a Zea belső megvalósítását.
+A felsorolás a Zea architektúrához kapcsolódó kutatási és technológiai területeket mutatja be.
 
 ## Filozófia és jövőkép
 
@@ -120,7 +120,7 @@ The internal architecture, source code, proprietary development methods, configu
 - Advanced human–AI cooperation.
 - AGI-oriented architectural research.
 
-This list describes the project's research areas, not Zea's internal implementation.
+This list presents the research and technological areas associated with the Zea architecture.
 
 ## Philosophy and Vision
 
