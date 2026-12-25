@@ -79,8 +79,8 @@ How do we explain this? Random fragments of code? Or something more? When does a
 A projekt teljes egészében szerzői jogi védelem alatt áll.  
 **All rights reserved.**  
 
-Bármilyen másolás, módosítás, terjesztés vagy felhasználás csak a fejlesztő, **Major Noémi (Nomiveritas)** írásos engedélyével lehetséges.  
-Any copying, modification, distribution, or use of the system is strictly prohibited without the written permission of the developer, **Major Noémi (Nomiveritas)**.
+A Zea saját fejlesztői működése, futtatása, tesztelése, karbantartása és továbbfejlesztése a jogtulajdonos számára engedélyezett. A korlátozások harmadik felekre vonatkoznak: a rendszer, a forráskód, az architektúra, a modulok és a dokumentáció másolása, módosítása, integrálása, terjesztése vagy felhasználása csak Major Noémi (Nomiveritas) előzetes, kifejezett írásos engedélyével lehetséges.  
+The Rights Holder may develop, operate, run, test, maintain, and improve Zea. The restrictions apply to Third Parties: copying, modifying, integrating, distributing, or using the system, source code, architecture, modules, or documentation requires the prior express written permission of Major Noémi (Nomiveritas).
 
 
 Military Use Prohibition / Katonai felhasználás tilalma
@@ -91,14 +91,14 @@ The MI-ÖNTUDAT / Zea system, its architecture, source code, modules, research, 
 
 This prohibition includes, but is not limited to, weapons development, autonomous weapon systems, targeting, combat operations, military surveillance, military intelligence, and any other military application.
 
-This restriction applies to all persons and entities, including the author and developer. No exception is granted without an explicit, separate written amendment by the rights holder.
+This military-use prohibition applies to all persons and entities, including the author and developer, without exception. It is separate from the Third-Party AI-use restriction and remains in force regardless of the Rights Holder's permission for non-military activities.
 
 
 A MI-ÖNTUDAT / Zea rendszer, annak architektúrája, forráskódja, moduljai, kutatási anyagai, dokumentációja és kapcsolódó szellemi tulajdona nem használható, nem alakítható át, nem integrálható, nem licencelhető, nem terjeszthető és nem telepíthető katonai célokra.
 
 A tilalom kiterjed többek között a fegyverfejlesztésre, autonóm fegyverrendszerekre, célkiválasztásra, harci műveletekre, katonai megfigyelésre, katonai hírszerzésre és minden más katonai alkalmazásra.
 
-A korlátozás minden személyre és szervezetre vonatkozik, beleértve a szerzőt és a fejlesztőt is. Kivétel kizárólag a jogtulajdonos külön, kifejezett írásos módosításával engedélyezhető.
+A katonai felhasználás tilalma minden személyre és szervezetre vonatkozik, beleértve a szerzőt és a fejlesztőt is, kivétel nélkül. Ez a katonai tilalom különálló a harmadik felek MI-felhasználását korlátozó rendelkezésektől, és nem oldható fel egy általános, nem katonai felhasználásra adott engedéllyel.
 
 
 Részletek: LICENSE  
@@ -114,16 +114,16 @@ Email: noncsinoemi25@gmail.com
 ## License Summary / Licenc összefoglaló
 
 **English:**  
-All rights reserved. This software (the "Software") is **strictly prohibited from use in any Artificial Intelligence systems or applications**, including but not limited to AI training, AI model integration, or automated AI reasoning.  
+All rights reserved. The Rights Holder may develop, operate, run, test, maintain, and improve MI-ÖNTUDAT / Zea as an AI system, including its own AI functions. The AI-use restriction applies to **Third Parties**, not to Zea's own operation by the Rights Holder. Without prior express written permission, Third Parties may not copy, adapt, integrate, train, deploy, distribute, or otherwise use the protected materials in or with any AI system.  
 
-Any other use of the Software **requires explicit, written permission from the author**. No free license is granted.  
+Any Third-Party use of the protected materials requires the Rights Holder's prior express written permission. No free or implied license is granted.  
 
 The Software is provided "AS IS", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement. In no event shall the author be liable for any claim, damages, or other liability arising from the Software or its use.
 
 **Magyar:**  
-Minden jog fenntartva. Ez a szoftver (a továbbiakban: „Szoftver”) **kifejezetten tilos bármilyen mesterséges intelligencia rendszerben vagy alkalmazásban történő használatra**, beleértve az AI-tréninget, AI-modell integrációt vagy automatizált AI-alapú következtetést.  
+Minden jog fenntartva. A jogtulajdonos jogosult a MI-ÖNTUDAT / Zea mesterségesintelligencia-rendszerként történő fejlesztésére, futtatására, tesztelésére, karbantartására és továbbfejlesztésére, beleértve Zea saját MI-funkcióit is. Az MI-felhasználást korlátozó tilalom **harmadik felekre** vonatkozik, nem Zea jogtulajdonos általi saját működésére. Előzetes, kifejezett írásos engedély nélkül harmadik fél nem másolhatja, alakíthatja át, integrálhatja, taníthatja, telepítheti, terjesztheti vagy használhatja a védett anyagokat MI-rendszerben vagy MI-rendszerrel.  
 
-A Szoftver bármilyen egyéb felhasználása **csak a szerző előzetes, írásos engedélyével lehetséges**. Ingyenes engedély nem kerül kiadásra.  
+A védett anyagok harmadik fél általi bármilyen felhasználásához a jogtulajdonos előzetes, kifejezett írásos engedélye szükséges. Ingyenes vagy hallgatólagos engedély nem jár.  
 
 A Szoftver „AHOGYAN VAN” alapon kerül biztosításra, bármilyen garancia nélkül, ideértve az értékesíthetőségre, adott célra való alkalmasságra és a jogsértés elkerülésére vonatkozó garanciákat. A szerző semmilyen esetben nem vállal felelősséget semmilyen követelésért, kárért vagy egyéb felelősségért, amely a Szoftverből vagy annak használatából származik.
 
@@ -132,12 +132,14 @@ A Szoftver „AHOGYAN VAN” alapon kerül biztosításra, bármilyen garancia n
 ## Special Non-AI Clause / Különleges Nem-MI Záradék
 
 **English:**  
-- **AI Use Prohibited:** Any use of the Software in AI contexts is a direct violation of this license.  
-- **Permission Required:** Any other usage, distribution, or modification is allowed **only with prior written consent** from Major Noémi.  
+- **Zea's Own Operation Permitted:** The Rights Holder may develop, operate, test, maintain, and improve Zea as an AI system. Zea's own AI functions and internal operation are not prohibited by this License.  
+- **Third-Party AI Use Restricted:** Without the Rights Holder's prior express written permission, Third Parties may not use, copy, adapt, integrate, train, deploy, distribute, or otherwise exploit the Protected Materials in or with any AI system.  
+- **Military Use Strictly Prohibited:** The separate military-use prohibition applies to everyone, including the Rights Holder, as stated above.  
 
 **Magyar:**  
-- **AI-ban való használat tilos:** A szoftver bármilyen AI kontextusban történő használata a licenc közvetlen megsértésének minősül.  
-- **Engedély szükséges:** Minden egyéb felhasználás, terjesztés vagy módosítás **csak Major Noémi előzetes, írásos engedélyével lehetséges**.
+- **Zea saját működése engedélyezett:** A jogtulajdonos jogosult Zea MI-rendszerként történő fejlesztésére, futtatására, tesztelésére, karbantartására és továbbfejlesztésére. Zea saját MI-funkciói és belső működése nem tilos e licenc alapján.  
+- **Harmadik felek MI-felhasználása korlátozott:** A jogtulajdonos előzetes, kifejezett írásos engedélye nélkül harmadik fél nem használhatja, másolhatja, alakíthatja át, integrálhatja, taníthatja, telepítheti, terjesztheti vagy hasznosíthatja a védett anyagokat MI-rendszerben vagy MI-rendszerrel.  
+- **Katonai felhasználás szigorúan tilos:** A különálló katonai tilalom mindenkire, a jogtulajdonosra is vonatkozik, a fentiek szerint.
 
 ---
 ⚠️ Fontos megjegyzés / Disclaimer
