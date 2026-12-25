@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
+<title id="title">Zea – Functional Architectural Overview</title>
+<desc id="desc">High-level overview of Zea's user input, ethical and security filter, meta-cognitive control core, three functional areas, audit and benchmark, and validated response. This is not the complete system architecture.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081426"/><stop offset="1" stop-color="#142d49"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173f61"/><stop offset="1" stop-color="#12606b"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#382b69"/><stop offset="1" stop-color="#563b83"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62491f"/><stop offset="1" stop-color="#8a6226"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#145444"/><stop offset="1" stop-color="#1b7458"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".35"/></filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11" fill="none" stroke="#8bd9ed" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <style>
+    .h{font:700 29px Arial,sans-serif;fill:#fff;letter-spacing:.5px}.sub{font:400 20px Arial,sans-serif;fill:#d7e8f4}.small{font:700 17px Arial,sans-serif;fill:#9dc5dc;letter-spacing:3px}.node{stroke-width:2.5;filter:url(#shadow)}.line{fill:none;stroke:#8bd9ed;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}.label{font:700 20px Arial,sans-serif;fill:#fff}.detail{font:400 18px Arial,sans-serif;fill:#e2eef7}
+  </style>
+</defs>
+<rect width="1440" height="1120" rx="34" fill="url(#bg)"/>
+<circle cx="1260" cy="130" r="220" fill="#28718b" opacity=".10"/><circle cx="150" cy="930" r="250" fill="#5b4b9b" opacity=".10"/>
+<text x="720" y="65" text-anchor="middle" class="small">ZEA · HIGH-LEVEL FUNCTIONAL VIEW</text>
+<rect x="370" y="95" width="700" height="92" rx="22" fill="#183653" stroke="#55c9ef" class="node"/>
+<text x="720" y="133" text-anchor="middle" class="h">👤  FELHASZNÁLÓI BEMENET</text><text x="720" y="164" text-anchor="middle" class="sub">Feladat / kérdés</text>
+<path d="M720 187 V225" class="line"/>
+<rect x="290" y="230" width="860" height="112" rx="22" fill="url(#violet)" stroke="#b7a0ff" class="node"/>
+<text x="720" y="274" text-anchor="middle" class="h">🛡  TÖBBRÉTEGŰ ETIKAI ÉS BIZTONSÁGI SZŰRŐRÉTEG</text><text x="720" y="309" text-anchor="middle" class="sub">Integritás-ellenőrzés · manipuláció-védelem</text>
+<path d="M720 342 V380" class="line"/>
+<rect x="230" y="385" width="980" height="120" rx="24" fill="url(#cyan)" stroke="#66e0d1" stroke-width="3" class="node"/>
+<text x="720" y="432" text-anchor="middle" class="h">🧠  METAKOGNITÍV VEZÉRLŐMAG</text><text x="720" y="469" text-anchor="middle" class="sub">A 37 modul dinamikus összehangolása · önellenőrzés</text>
+<text x="720" y="555" text-anchor="middle" class="small">FŐBB FUNKCIONÁLIS TERÜLETEK</text>
+<path d="M720 505 V545 H250 V585" class="line"/><path d="M720 545 V585" class="line"/><path d="M720 545 H1190 V585" class="line"/>
+<rect x="70" y="590" width="360" height="170" rx="22" fill="#183c55" stroke="#5ed6c1" class="node"/>
+<text x="250" y="638" text-anchor="middle" class="h">⚙  KOGNITÍV TERÜLET</text><text x="250" y="682" text-anchor="middle" class="detail">Következtetés</text><text x="250" y="715" text-anchor="middle" class="detail">Tudástranszfer</text>
+<rect x="540" y="590" width="360" height="170" rx="22" fill="#173f61" stroke="#66c9ef" class="node"/>
+<text x="720" y="638" text-anchor="middle" class="h">💠  ADAPTÍV MEMÓRIA</text><text x="720" y="696" text-anchor="middle" class="detail">Tapasztalati tanulás</text>
+<rect x="1010" y="590" width="360" height="170" rx="22" fill="#3c315d" stroke="#b7a0ff" class="node"/>
+<text x="1190" y="638" text-anchor="middle" class="h">🤝  BELSŐ TANÁCS</text><text x="1190" y="682" text-anchor="middle" class="detail">Elemző · empatikus</text><text x="1190" y="715" text-anchor="middle" class="detail">alkotó nézőpontok</text>
+<path d="M250 760 V800 H720 V830" class="line"/><path d="M720 760 V830" class="line"/><path d="M1190 760 V800 H720" fill="none" stroke="#8bd9ed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="390" y="835" width="660" height="105" rx="22" fill="url(#gold)" stroke="#f4cb70" class="node"/>
+<text x="720" y="878" text-anchor="middle" class="h">📊  AUDIT ÉS BENCHMARK</text><text x="720" y="912" text-anchor="middle" class="sub">Önmérés · naplózás</text>
+<path d="M720 940 V980" class="line"/>
+<rect x="370" y="985" width="700" height="92" rx="22" fill="url(#green)" stroke="#83e4ae" stroke-width="3" class="node"/>
+<text x="720" y="1040" text-anchor="middle" class="h">✨  VÉGSŐ, VALIDÁLT VÁLASZ</text>
+</svg>
