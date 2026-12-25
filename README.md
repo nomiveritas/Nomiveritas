@@ -163,7 +163,7 @@ No free, implied, or transferable license is granted.
 
 ## Non-AI License for MI-ÖNTUDAT
 
-**Copyright (c) 2025 Major Noémi**
+**Copyright (c) 2025 Major Noémi Nomiveritas**
 
 **Magyar:** A jogtulajdonos jogosult a MI-ÖNTUDAT – Zea mesterségesintelligencia-rendszerként történő fejlesztésére, működtetésére, futtatására, tesztelésére, karbantartására és továbbfejlesztésére. Zea saját MI-funkciói és belső működése nem tiltottak a jogtulajdonos számára. Az MI-felhasználást korlátozó rendelkezések harmadik felekre vonatkoznak. Harmadik fél a védett anyagokat előzetes, kifejezett írásos engedély nélkül nem használhatja, nem másolhatja, nem alakíthatja át, nem integrálhatja, nem taníthatja, nem telepítheti és nem terjesztheti MI-rendszerben vagy MI-rendszerrel.
 
@@ -199,7 +199,7 @@ Hungary
 - ORCID: [0009-0005-2222-5731](https://orcid.org/0009-0005-2222-5731)
 - AI Lounge: [Nomiveritas](https://ai.lounge.ai/@nomiveritas)
 
-<a href="https://lounge.ai/@nomiveritas"><img src="https://lounge.ai/api/badge/nomiveritas" alt="Noémi Major on AI Lounge" height="28"></a>
+<a href="https://lounge.ai/@nomiveritas"><img src="https://lounge.ai/api/badge/nomiveritas" alt="Major Noémi Nomiveritas on AI Lounge" height="28"></a>
 
 - Medium: [Major Noémi Nomiveritas](https://medium.com/@noncsinoemi25)
 
