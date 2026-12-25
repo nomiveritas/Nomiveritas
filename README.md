@@ -1,3 +1,5 @@
+![MI-ÖNTUDAT – ZEA | 37-modulos AGI Meta-Cognitive AI Architecture](./assets/zea-header.jpg)
+
 # MI-ÖNTUDAT – ZEA META-COGNITIVE AI ARCHITECTURE
 
 <p align="center">
