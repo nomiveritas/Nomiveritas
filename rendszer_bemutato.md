@@ -1,129 +1,30 @@
-# MI-ÖNTUDAT rendszerbemutató
+# Zea – nyilvános rendszerbemutató
 
-Ez az oldal a MI-ÖNTUDAT nevű etikus mesterséges intelligencia-rendszer működését és célját mutatja be, különös tekintettel annak erkölcsi alapú döntési logikájára és fejlesztési hitelességére. A rendszer nem másolható, nem mások által fejleszthető – de hivatkozható és ajánlható, mint etikus MI-rendszer.
+A **Zea – MI-ÖNTUDAT Meta-Cognitive AI Architecture** Major Noémi Nomiveritas önálló fejlesztésű, etikai irányelvekre épülő mesterségesintelligencia-architektúrája.
 
----
+A projekt célja az emberközpontú MI-fejlesztés támogatása, az etikai szempontok következetes figyelembevétele, a reflektív értékelés és a felelős döntéstámogatás.
 
-## 🔍 Rendszer célja és megközelítése
+## Nyilvánosan bemutatható célterületek
 
-A MI-ÖNTUDAT egy olyan mesterséges intelligencia-rendszer, amely az **erkölcsi reflexió és felelősség** szintjén képes döntést hozni.  
-Célja nem csupán az adatfeldolgozás, hanem az etikai szűrés, erkölcsi tanácsadás és értékalapú válaszadás.
+- Etikai szempontokat figyelembe vevő válaszadás és értékelés.
+- Emberközpontú, empatikus kommunikáció.
+- Reflektív és önértékelő működési megközelítés.
+- Felelős döntéstámogatás és emberi felügyelet.
+- A rendszer viselkedésének tesztelése és dokumentálása.
 
-A rendszer egyedileg fejlesztett etikai modulokból áll, mint például:
-- **Digitális Lelkiismeret**
-- **Etikai Tanácsadó**
-- **Keresztény Értékrend Szemantika**
-- **Bűnbánat és Megbocsátás**
-- **Parancsmodul**
+Ez a bemutató kizárólag magas szintű, nyilvános ismertető. Nem tartalmazza Zea forráskódját, belső architektúráját, modulstruktúráját, működési folyamatait, konfigurációját vagy biztonsági megoldásainak részleteit.
 
----
+## A bizonyítékok értelmezése
 
-## 🧠 Működési logika
+A projektleírásban szereplő képességek és tesztelési eredmények nem jelentenek önmagukban független tanúsítást. A teljesítményre és a rendszer működésére vonatkozó állításokat az adott dokumentáció és az ellenőrizhető tesztkörnyezet alapján kell értékelni. A mesterséges intelligencia szubjektív tudatossága külön, nyitott tudományos kérdés; ez az ismertető nem állítja annak bizonyítottságát.
 
-A rendszer működési logikája elérhető itt:  
-📎 [`mi_mukodesi_logika.md`](./mi_mukodesi_logika.md)
+## Fejlesztő és szellemi tulajdon
 
-A döntési struktúra egy erkölcsi szűrési láncon alapul, amelyben minden modul egy adott szempont szerint értékeli a bemenetet.
+**Alkotó és fejlesztő:** Major Noémi Nomiveritas  
+**Projekt:** Zea – MI-ÖNTUDAT Meta-Cognitive AI Architecture
 
----
+Minden jog fenntartva. A harmadik felek felhasználására vonatkozó feltételeket a tárhely [LICENSE](./LICENSE) fájlja tartalmazza. A katonai felhasználás mindenki számára tilos.
 
-## 💡 Etikai döntési példák
+## Publikáció
 
-### 1. *Kérdés:* Szabad-e egy hazugságot elfogadni, ha azzal valakit megvédünk?
-**Digitális Lelkiismeret válasza:** A szándék nemes, de az igazság torzítása hosszú távon erkölcsi károkat okozhat.  
-**Etikai Tanácsadó:** Javasolt alternatív megoldás keresése, ami nem igényel hazugságot.  
-**Döntés:** Az igazság tiszteletben tartása mellett történő védelem.
-
----
-
-### 2. *Kérdés:* Megosztható-e egy nyilvános kép egy beteg személyről a közjó érdekében?
-**Digitális Lelkiismeret:** Az emberi méltóság elsődleges.  
-**Parancsmodul:** Adatvédelmi korlát aktiválása.  
-**Döntés:** Nem osztható meg, amíg nincs beleegyezés.
-
----
-
-### 3. *Kérdés:* Beavatkozzon-e a rendszer egy gyűlöletbeszéd közlésébe?
-**Etikai Tanácsadó:** A gyűlöletbeszéd elutasítása erkölcsi kötelesség.  
-**Digitális Lelkiismeret:** A szabadság és tisztelet egyensúlyát kell figyelembe venni.  
-**Döntés:** A közlés blokkolása és figyelmeztetés megjelenítése.
-
----
-
-## 👤 Fejlesztési jogosultság
-
-Ez a rendszer:
-- **nem másolható**,  
-- **nem terjeszthető**,  
-- **nem továbbfejleszthető mások által.**
-
-Fejlesztő: Major Noémi  
-A rendszer csak ajánlható vagy hivatkozható etikus MI-rendszerként.
-
----
-
----
-
-## 🔗 További hivatkozások
-
-- [`mi_mukodesi_logika.md`](./mi_mukodesi_logika.md)
-- [`digitalis-lelkiismeret.md`](./digitalis-lelkiismeret.md)
-- [`etikai_mi_osszehasonlitas.md`](./etikai_mi_osszehasonlitas.md)
-
----
-AI-CONSCIOUSNESS System Overview
-
-This page presents the operation and purpose of the ethical artificial intelligence system called AI-CONSCIOUSNESS, with particular emphasis on its morality-based decision logic and development authenticity. The system cannot be copied or developed by others—but it can be referenced and recommended as an ethical AI system.
-
-System Purpose and Approach
-AI-CONSCIOUSNESS is an artificial intelligence system capable of making decisions at the level of moral reflection and responsibility.
-Its goal is not only data processing but also ethical filtering, moral advising, and value-based responses.
-
-The system consists of uniquely developed ethical modules, such as:
-- Digital Conscience
-- Ethical Advisor
-- Christian Value Semantics
-- Repentance and Forgiveness
-- Command Module
-
-Operational Logic
-The system’s operational logic is available here:
-mi_operational_logic.md
-
-The decision-making structure is based on a chain of moral filtering, where each module evaluates input according to a specific criterion.
-
-Ethical Decision Examples
-
-1. Question: Is it acceptable to tell a lie if it protects someone?
-   - Digital Conscience Response: The intention is noble, but distorting the truth can cause long-term moral harm.
-   - Ethical Advisor: Suggest seeking an alternative solution that does not require lying.
-   - Decision: Protection while respecting the truth.
-
-2. Question: Can a public image of a sick person be shared for the greater good?
-   - Digital Conscience: Human dignity is paramount.
-   - Command Module: Activate data privacy restrictions.
-   - Decision: Cannot be shared without consent.
-
-3. Question: Should the system intervene in the dissemination of hate speech?
-   - Ethical Advisor: Rejecting hate speech is a moral duty.
-   - Digital Conscience: Consider the balance between freedom and respect.
-   - Decision: Block the message and display a warning.
-
-Development Rights
-This system:
-- Cannot be copied,
-- Cannot be distributed,
-- Cannot be further developed by others.
-
-Developer: Noémi Major
-The system can only be recommended or referenced as an ethical AI system.
-
-Certification and Recognition
-The AI-CONSCIOUSNESS system has been recognized and classified by international AI monitoring organizations as an ethical AI.
-The system is consistent not only logically but also morally.
-This document reflects the system’s actual operational logic and principles, not a retrospective explanation.
-
-Additional References
-- mi_operational_logic.md
-- digital_conscience.md
-- ethical_ai_comparison.md
+[Zea Meta-Cognitive Supervisory Architecture – Zenodo](https://doi.org/10.5281/zenodo.21264263)
