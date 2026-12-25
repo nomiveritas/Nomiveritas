@@ -198,6 +198,9 @@ Hungary
 - GitHub: [nomiveritas](https://github.com/nomiveritas)
 - ORCID: [0009-0005-2222-5731](https://orcid.org/0009-0005-2222-5731)
 - AI Lounge: [Nomiveritas](https://ai.lounge.ai/@nomiveritas)
+
+<a href="https://lounge.ai/@nomiveritas"><img src="https://lounge.ai/api/badge/nomiveritas" alt="Noémi Major on AI Lounge" height="28"></a>
+
 - Medium: [Major Noémi Nomiveritas](https://medium.com/@noncsinoemi25)
 
 # 📚 Publikációk és kutatási anyagok / Publications and Research
