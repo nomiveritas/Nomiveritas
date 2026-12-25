@@ -47,7 +47,7 @@
 
 A **MI-ÖNTUDAT – Zea** egy működő prototípus, amely az etikus, emberközpontú és metakognitív mesterséges intelligencia fejlesztésének önálló megközelítését képviseli.
 
-A 37 modulból álló architektúra az intelligens viselkedés, az alkalmazkodóképesség, a reflektív képességek és az ember–MI együttműködés lehetőségeinek kutatására és megvalósítására irányul.
+A 37 modulból álló Zea-architektúra integráltan tartalmazza az általános célú következtetés, a tudástranszfer, az adaptáció, a tervezés, a problémamegoldás és a metakognitív felügyelet képességterületeit.
 
 A Zea kutatási fókusza a metakognitív mesterséges intelligencia, az adaptív intelligencia, az etikus MI, a gépi kogníció és az emberközpontú MI-fejlesztés területeit öleli fel.
 
@@ -104,7 +104,7 @@ A mesterséges intelligencia célja az emberi képességek kiegészítése, nem 
 
 **MI-ÖNTUDAT – Zea** is a working prototype representing an independent approach to ethical, human-centered, and meta-cognitive artificial intelligence.
 
-The 37-module architecture is focused on exploring and implementing possibilities in intelligent behavior, adaptability, reflective capabilities, and human–AI cooperation.
+The 37-module Zea architecture integrates capability areas including general-purpose reasoning, knowledge transfer, adaptation, planning, problem-solving, and metacognitive supervision.
 
 Zea's research focus spans meta-cognitive artificial intelligence, adaptive intelligence, ethical AI, machine cognition, and human-centered AI development.
 
