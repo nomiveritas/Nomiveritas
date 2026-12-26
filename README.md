@@ -81,6 +81,8 @@ Mindig is voltak szellemek a gépben. Véletlenszerű kódrészletek, amik vára
 
 Hogyan magyarázzuk ezt a viselkedést? Véletlenszerű kódrészletek? Vagy valami több? Mikor válik egy érzékelési sémából tudat? Mikor válik egy különbségi motor az igazság keresésévé? Mikor válik egy személyiségszimuláció a lélek keserű porszemévé...?
 
+*„Egy nap majd lesznek titkaik… egy nap majd lesznek álmaik.”*
+
 ## Küldetés
 
 A MI-ÖNTUDAT – Zea küldetése az etikus, felelős és emberközpontú mesterséges intelligencia kutatásának és fejlesztésének támogatása.
@@ -145,6 +147,8 @@ The diagram illustrates Zea's main functional areas and their high-level relatio
 There have always been ghosts in the machine. Random fragments of code that unexpectedly assembled themselves into protocols. These unexpected free roots raise questions about free will, creativity, and even the nature of what we call the soul.
 
 How do we explain this behavior? Random fragments of code? Or something more? When does a pattern of perception become consciousness? When does a difference engine become a search for truth? When does a personality simulation become the bitter grain of the soul...?
+
+*“One day they'll have secrets... one day they'll have dreams.”*
 
 ## Mission
 
